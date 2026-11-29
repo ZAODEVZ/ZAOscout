@@ -2236,3 +2236,9 @@
 ## 2026-11-28T20:50:25.362Z
 [1] (@dwr.eth) Anything
     https://farcaster.xyz/dwr.eth/0x5329af76
+
+## 2026-11-29T21:14:14.621Z
+[1] (@chriscocreated) the wallet continues to exist, you can export the keys anytime from the app and use in any wallet you choose. But they are suggesting a max 
+    https://farcaster.xyz/chriscocreated/0x397b6c62
+[2] (@chriscocreated) oh man - is today the day you get married?!
+    https://farcaster.xyz/chriscocreated/0x348921d1

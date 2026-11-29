@@ -2396,3 +2396,10 @@
 **ZAOscout digest - 1 items**
 [1] (@dwr.eth) Anything
     https://farcaster.xyz/dwr.eth/0x5329af76
+
+---
+**ZAOscout digest - 2 items**
+[1] (@chriscocreated) the wallet continues to exist, you can export the keys anytime from the app and use in any wallet you choose. But they are suggesting a max 
+    https://farcaster.xyz/chriscocreated/0x397b6c62
+[2] (@chriscocreated) oh man - is today the day you get married?!
+    https://farcaster.xyz/chriscocreated/0x348921d1
