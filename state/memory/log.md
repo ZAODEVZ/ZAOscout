@@ -2242,3 +2242,11 @@
     https://farcaster.xyz/chriscocreated/0x397b6c62
 [2] (@chriscocreated) oh man - is today the day you get married?!
     https://farcaster.xyz/chriscocreated/0x348921d1
+
+## 2026-12-01T03:43:37.171Z
+[1] (@chriscocreated) Simpler times. And love the look of this, will deffo be dinner for one in my house though.
+    https://farcaster.xyz/chriscocreated/0xfdf76c56
+[2] (@dwr.eth) 👀
+    https://farcaster.xyz/dwr.eth/0x1c4fca66
+[3] (@dwr.eth) Polycentralized is a good reframe of the sufficiently decentralized concept.   Also some elements of what made channels special for a subset
+    https://farcaster.xyz/dwr.eth/0xcd68925b
