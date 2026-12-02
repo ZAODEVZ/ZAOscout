@@ -2412,3 +2412,14 @@
     https://farcaster.xyz/dwr.eth/0x1c4fca66
 [3] (@dwr.eth) Polycentralized is a good reframe of the sufficiently decentralized concept.   Also some elements of what made channels special for a subset
     https://farcaster.xyz/dwr.eth/0xcd68925b
+
+---
+**ZAOscout digest - 4 items**
+[1] (@chriscocreated) you too!
+    https://farcaster.xyz/chriscocreated/0x8cf7fd1d
+[2] (@chriscocreated) that soounds like hard work! movies make you pay attention and stuff
+    https://farcaster.xyz/chriscocreated/0x1b8eb892
+[3] (@chriscocreated) drop a link. I'm here for a bit, might need to pop and get dinner
+    https://farcaster.xyz/chriscocreated/0x18a61a19
+[4] (@chriscocreated) guess what time I woke up. gud read, thanks
+    https://farcaster.xyz/chriscocreated/0x8579407f
