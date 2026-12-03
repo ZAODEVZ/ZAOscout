@@ -2260,3 +2260,13 @@
     https://farcaster.xyz/chriscocreated/0x18a61a19
 [4] (@chriscocreated) guess what time I woke up. gud read, thanks
     https://farcaster.xyz/chriscocreated/0x8579407f
+
+## 2026-12-03T15:46:38.097Z
+[1] (@chriscocreated) love this shot, I spent a few years down the road in cov
+    https://farcaster.xyz/chriscocreated/0x4dc0debc
+[2] (@chriscocreated) just DM'd about an arts centre I'm building here
+    https://farcaster.xyz/chriscocreated/0xed59e96e
+[3] (@chriscocreated) so fun!
+    https://farcaster.xyz/chriscocreated/0x0e697866
+[4] (@chriscocreated) hope you hasd a wonderful day!!
+    https://farcaster.xyz/chriscocreated/0x8c12833d
