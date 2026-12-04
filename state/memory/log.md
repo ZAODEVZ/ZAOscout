@@ -2270,3 +2270,15 @@
     https://farcaster.xyz/chriscocreated/0x0e697866
 [4] (@chriscocreated) hope you hasd a wonderful day!!
     https://farcaster.xyz/chriscocreated/0x8c12833d
+
+## 2026-12-04T21:26:23.541Z
+[1] (@chriscocreated) I thought this might be up your street. And  can you let your assistant #1 know - she's probably too busy to play though.
+    https://farcaster.xyz/chriscocreated/0x94a2b21a
+[2] (@chriscocreated) Do you see what Neil Stevenson is upto. Creating an AI Jane Austen World inside of Fortnights unreal engine.  I'm putting my name down to ha
+    https://farcaster.xyz/chriscocreated/0x7da7e0fd
+[3] (@chriscocreated) dm'ing I got plans for the Art Centre
+    https://farcaster.xyz/chriscocreated/0x1e643a2a
+[4] (@chriscocreated) i see  in there! how was ns? what you doing now?
+    https://farcaster.xyz/chriscocreated/0x7c0edb2d
+[5] (@chriscocreated) 🫂 just wanted to check you'd seen my DM about you having a page in the arts centre for farcaster I'm putting together
+    https://farcaster.xyz/chriscocreated/0xbb42d0e7
