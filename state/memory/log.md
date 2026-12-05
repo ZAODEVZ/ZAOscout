@@ -2282,3 +2282,17 @@
     https://farcaster.xyz/chriscocreated/0x7c0edb2d
 [5] (@chriscocreated) 🫂 just wanted to check you'd seen my DM about you having a page in the arts centre for farcaster I'm putting together
     https://farcaster.xyz/chriscocreated/0xbb42d0e7
+
+## 2026-12-05T21:14:05.153Z
+[1] (@chriscocreated) Brown - but that is the timid choice
+    https://farcaster.xyz/chriscocreated/0xfbbd12bf
+[2] (@chriscocreated) “solve the puzzle of yourself. Not the problem of yourself, no, but the puzzle, the beautiful puzzle. Do this every day. If you can solve th
+    https://farcaster.xyz/chriscocreated/0xdcac1997
+[3] (@chriscocreated) …in 2001  …oh
+    https://farcaster.xyz/chriscocreated/0xc417b818
+[4] (@chriscocreated) *I’m
+    https://farcaster.xyz/chriscocreated/0x91b33746
+[5] (@chriscocreated) Aaaaaamen!
+    https://farcaster.xyz/chriscocreated/0xdee411db
+[6] (@jacek) The quantum threat feels like Y2K to me. We usually prepare well for what we can foresee, it's the blindsides that worry me. If I were swing
+    https://farcaster.xyz/jacek/0xe3a2c807
