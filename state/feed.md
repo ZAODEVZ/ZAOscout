@@ -2462,3 +2462,12 @@
     https://farcaster.xyz/chriscocreated/0xdee411db
 [6] (@jacek) The quantum threat feels like Y2K to me. We usually prepare well for what we can foresee, it's the blindsides that worry me. If I were swing
     https://farcaster.xyz/jacek/0xe3a2c807
+
+---
+**ZAOscout digest - 3 items**
+[1] (@chriscocreated) Sunday afternoon treat. Croissant bread toasted with coffee butter
+    https://farcaster.xyz/chriscocreated/0x83641d06
+[2] (@chriscocreated) And perhaps the priority is to experiment and to play before choosing anything
+    https://farcaster.xyz/chriscocreated/0xe02277df
+[3] (@chriscocreated) Beautiful Ranjeet, would you add to the collection also?  https://farcaster.xyz/chriscocreated/0x75938e62
+    https://farcaster.xyz/chriscocreated/0xd288bf8e
