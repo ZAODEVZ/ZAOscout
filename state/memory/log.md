@@ -2304,3 +2304,23 @@
     https://farcaster.xyz/chriscocreated/0xe02277df
 [3] (@chriscocreated) Beautiful Ranjeet, would you add to the collection also?  https://farcaster.xyz/chriscocreated/0x75938e62
     https://farcaster.xyz/chriscocreated/0xd288bf8e
+
+## 2026-12-08T02:53:46.039Z
+[1] (@chriscocreated) from the historical movement
+    https://farcaster.xyz/chriscocreated/0x204aad74
+[2] (@chriscocreated) Open to the public tomorrow artscentre.xyz
+    https://farcaster.xyz/chriscocreated/0x73b56e0d
+[3] (@chriscocreated) GN Farcaster, looking forward to launching with you tomorrow.
+    https://farcaster.xyz/chriscocreated/0x29e40436
+[4] (@chriscocreated) what are a couple of dadaist images that most resonate with you?
+    https://farcaster.xyz/chriscocreated/0x12b9774d
+[5] (@chriscocreated) love their work. its so fragile. hope they find their way back here. What is it about the work that inspires you?
+    https://farcaster.xyz/chriscocreated/0xc3f720b0
+[6] (@jacek) up and to the right, love to see it 📈
+    https://farcaster.xyz/jacek/0xff7ccc40
+[7] (@jacek) Going weekly. Also working on the sloth's voice, adding subtitles, and making the copy more in depth. This one went a bit too fast imo
+    https://farcaster.xyz/jacek/0x8374bbb3
+[8] (@jacek) The world is becoming increasingly unserious.  So we hired an equally unserious news anchor.  Welcome to DEGEN TV.
+    https://farcaster.xyz/jacek/0x18206544
+[9] (@jacek) An unforeseen result of starting Degen: many friends and family hold it. All bought off the market as a long term bet on me, knowing the ris
+    https://farcaster.xyz/jacek/0x03d944da
