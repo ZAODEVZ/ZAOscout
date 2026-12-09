@@ -2492,3 +2492,20 @@
     https://farcaster.xyz/jacek/0x18206544
 [9] (@jacek) An unforeseen result of starting Degen: many friends and family hold it. All bought off the market as a long term bet on me, knowing the ris
     https://farcaster.xyz/jacek/0x03d944da
+
+---
+**ZAOscout digest - 7 items**
+[1] (@chriscocreated) Nice to see you on my feed again Kris
+    https://farcaster.xyz/chriscocreated/0x33d6b6d4
+[2] (@chriscocreated) a pleasure - love to see your work here
+    https://farcaster.xyz/chriscocreated/0x69385a8c
+[3] (@chriscocreated) love the colour combo here
+    https://farcaster.xyz/chriscocreated/0xc65b1125
+[4] (@chriscocreated) love to see it!
+    https://farcaster.xyz/chriscocreated/0xe75484db
+[5] (@chriscocreated) Artists exploring the future, inspiring artists. I love to see it at the /artscentre
+    https://farcaster.xyz/chriscocreated/0x6a087db1
+[6] (@jacek) More coming sir 🫡
+    https://farcaster.xyz/jacek/0x85bb9085
+[7] (@jacek) As a subscriber and avid reader of Michael Burry's Cassandra Unchained, I was disappointed by today's post, where Dr. Burry calls Bitcoin ra
+    https://farcaster.xyz/jacek/0x68e99a7e
