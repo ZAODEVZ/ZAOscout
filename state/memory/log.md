@@ -2340,3 +2340,17 @@
     https://farcaster.xyz/jacek/0x85bb9085
 [7] (@jacek) As a subscriber and avid reader of Michael Burry's Cassandra Unchained, I was disappointed by today's post, where Dr. Burry calls Bitcoin ra
     https://farcaster.xyz/jacek/0x68e99a7e
+
+## 2026-12-10T04:01:12.485Z
+[1] (@chriscocreated) If you’re having difficulty minting try a different wallet, or the webapp
+    https://farcaster.xyz/chriscocreated/0x8f92f27d
+[2] (@chriscocreated) cheers man!
+    https://farcaster.xyz/chriscocreated/0xd8948b41
+[3] (@chriscocreated) New feature at the /artscentre you can now tip any artist in USDC thanks to  for the suggestion!  (watch out for the farcaster wallet being 
+    https://farcaster.xyz/chriscocreated/0xceda5218
+[4] (@chriscocreated) I just sent you a $1 tip for your work at The Arts Centre 🟪 “you bring joy to my timeline, thank you”
+    https://farcaster.xyz/chriscocreated/0x05fd92be
+[5] (@chriscocreated) ive enjoyed this interaction so much!
+    https://farcaster.xyz/chriscocreated/0xcd814a6b
+[6] (@jacek) Onchain options are a blue ocean right now and it's why I'm building yeetr.fun.  Agree with Marlon that distro is the nut to crack. Where I'
+    https://farcaster.xyz/jacek/0x1e24ae9b
