@@ -2524,3 +2524,16 @@
     https://farcaster.xyz/chriscocreated/0xcd814a6b
 [6] (@jacek) Onchain options are a blue ocean right now and it's why I'm building yeetr.fun.  Agree with Marlon that distro is the nut to crack. Where I'
     https://farcaster.xyz/jacek/0x1e24ae9b
+
+---
+**ZAOscout digest - 5 items**
+[1] (@chriscocreated) Love seeing this: Experience at /artscentre causes personal development + relationship development + sharing insight & learning.   Article i
+    https://farcaster.xyz/chriscocreated/0x0a46b82f
+[2] (@chriscocreated) no nothing, I think we are poorer for it. Thank you for sharing
+    https://farcaster.xyz/chriscocreated/0x1c4adac8
+[3] (@chriscocreated) Those colours! And the composition
+    https://farcaster.xyz/chriscocreated/0x77e8e0db
+[4] (@chriscocreated) https://farcaster.xyz/wellzy/0x14aac30c
+    https://farcaster.xyz/chriscocreated/0x33582593
+[5] (@chriscocreated) https://farcaster.xyz/chriscocreated/0x6bb8a65e
+    https://farcaster.xyz/chriscocreated/0xdddc9523
