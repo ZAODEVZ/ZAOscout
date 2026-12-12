@@ -2366,3 +2366,17 @@
     https://farcaster.xyz/chriscocreated/0x33582593
 [5] (@chriscocreated) https://farcaster.xyz/chriscocreated/0x6bb8a65e
     https://farcaster.xyz/chriscocreated/0xdddc9523
+
+## 2026-12-12T06:27:43.702Z
+[1] (@chriscocreated) "Your career. Your relationships. Your life. You do not choose them once, you choose them every day. There is never a day in which you do no
+    https://farcaster.xyz/chriscocreated/0xa1bf1bb3
+[2] (@chriscocreated) In a big fan of Erik’s archive of his grandfathers accident scene photos
+    https://farcaster.xyz/chriscocreated/0x23d7fc92
+[3] (@chriscocreated) Featured at The Arts Centre: Mia ().  "I hope what I create and share makes people smile, feel understood, find a little piece of themselves
+    https://farcaster.xyz/chriscocreated/0xe53a4827
+[4] (@chriscocreated) Daily Creative Act 03: The B-Side  First, look around: find a shadow that is more interesting than the object casting it, and crop the frame
+    https://farcaster.xyz/chriscocreated/0x84ad59e6
+[5] (@chriscocreated) a pleasure!
+    https://farcaster.xyz/chriscocreated/0xfdb036b1
+[6] (@jacek) Options have always been difficult for many retail traders to wrap their heads around, despite how useful they can be for managing risk and 
+    https://farcaster.xyz/jacek/0x9b225aa1
