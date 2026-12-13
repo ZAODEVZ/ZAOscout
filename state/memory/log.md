@@ -2380,3 +2380,9 @@
     https://farcaster.xyz/chriscocreated/0xfdb036b1
 [6] (@jacek) Options have always been difficult for many retail traders to wrap their heads around, despite how useful they can be for managing risk and 
     https://farcaster.xyz/jacek/0x9b225aa1
+
+## 2026-12-13T05:08:33.039Z
+[1] (@chriscocreated) one of a small handful that rattle around in my head. Though I was surprised to find ‘yellow wood’ in the first line
+    https://farcaster.xyz/chriscocreated/0x12d5be49
+[2] (@chriscocreated) Two roads diverged in a wood, and I— I took the one less traveled by, And that has made all the difference.  - Robert Frost
+    https://farcaster.xyz/chriscocreated/0x700c9621
