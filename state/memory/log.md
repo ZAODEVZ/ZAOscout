@@ -2386,3 +2386,15 @@
     https://farcaster.xyz/chriscocreated/0x12d5be49
 [2] (@chriscocreated) Two roads diverged in a wood, and I— I took the one less traveled by, And that has made all the difference.  - Robert Frost
     https://farcaster.xyz/chriscocreated/0x700c9621
+
+## 2026-12-14T04:18:47.773Z
+[1] (@chriscocreated) Featured at The Arts Centre: Hamed ().  "Poems are stories condensed into pure emotion."  Their launch week ticket is $1 until Tuesday 15 De
+    https://farcaster.xyz/chriscocreated/0xee25ccb8
+[2] (@chriscocreated) this is wonderful  love this collaboration so much
+    https://farcaster.xyz/chriscocreated/0x52f793c4
+[3] (@chriscocreated) Featured at The Arts Centre: Kirill ().  "Look beyond what you've known as beautiful."  Their launch week ticket is $1 until Tuesday 15 Dece
+    https://farcaster.xyz/chriscocreated/0xb01c9cca
+[4] (@chriscocreated) I hear it!
+    https://farcaster.xyz/chriscocreated/0x244f7bea
+[5] (@chriscocreated) oh look at that colour pallet and textures  almost an arial landscape photograph
+    https://farcaster.xyz/chriscocreated/0x00babe94
