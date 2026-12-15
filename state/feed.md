@@ -2572,3 +2572,16 @@
     https://farcaster.xyz/chriscocreated/0x244f7bea
 [5] (@chriscocreated) oh look at that colour pallet and textures  almost an arial landscape photograph
     https://farcaster.xyz/chriscocreated/0x00babe94
+
+---
+**ZAOscout digest - 5 items**
+[1] (@chriscocreated) 200 hands waiting to be clean
+    https://farcaster.xyz/chriscocreated/0xbd08a779
+[2] (@chriscocreated) Opportunity for a Hamlet meme?
+    https://farcaster.xyz/chriscocreated/0xbc33b391
+[3] (@chriscocreated) Last day to record your support onchain with these $1 commemoratives.   I’ve just completed my launch week collection with "fencing" by  fro
+    https://farcaster.xyz/chriscocreated/0xc57d93b2
+[4] (@chriscocreated) What’s a banya?
+    https://farcaster.xyz/chriscocreated/0x5981ea1d
+[5] (@chriscocreated) "ploomp" what a work! I recognise that sound!
+    https://farcaster.xyz/chriscocreated/0x8941ead9
