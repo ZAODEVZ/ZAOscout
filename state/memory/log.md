@@ -2410,3 +2410,15 @@
     https://farcaster.xyz/chriscocreated/0x5981ea1d
 [5] (@chriscocreated) "ploomp" what a work! I recognise that sound!
     https://farcaster.xyz/chriscocreated/0x8941ead9
+
+## 2026-12-16T06:25:49.168Z
+[1] (@chriscocreated) added to https://artscentre.xyz/collection/kazakhstan
+    https://farcaster.xyz/chriscocreated/0x0bf7273d
+[2] (@chriscocreated) now I'm intrigued - how does it differ from a sauna?
+    https://farcaster.xyz/chriscocreated/0xd7c2127b
+[3] (@chriscocreated) Last 2 hours to collect your launch week piece  artscentre.xyz/m/launch-tickets?v=2
+    https://farcaster.xyz/chriscocreated/0xff576e95
+[4] (@chriscocreated) I have long suspected that being a dog could be done more efficiently. by , 6th on Folio today   Bert is a wise dog - recommend taking a rea
+    https://farcaster.xyz/chriscocreated/0x374871bb
+[5] (@chriscocreated) thank you for sharing Bert, beautifully done
+    https://farcaster.xyz/chriscocreated/0xa4e5dee0
