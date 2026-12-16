@@ -2598,3 +2598,16 @@
     https://farcaster.xyz/chriscocreated/0x374871bb
 [5] (@chriscocreated) thank you for sharing Bert, beautifully done
     https://farcaster.xyz/chriscocreated/0xa4e5dee0
+
+---
+**ZAOscout digest - 5 items**
+[1] (@chriscocreated) Could someone at  do me a favour and send me a photo of the best public wall in the building to project onto - as big as possible. 🙏  cc
+    https://farcaster.xyz/chriscocreated/0x2f71769d
+[2] (@chriscocreated) It’s better than the alternative
+    https://farcaster.xyz/chriscocreated/0xdb01a0ab
+[3] (@chriscocreated) We're just getting started. Thank you for your support!
+    https://farcaster.xyz/chriscocreated/0x6f222782
+[4] (@chriscocreated) Hi Ali, I'd love to see this in here, either add it yourself or give me the thumbsup  https://artscentre.xyz/collection/kazakhstan
+    https://farcaster.xyz/chriscocreated/0xe4e05536
+[5] (@chriscocreated) Top supporters of The Arts Centre 🟪   leads with 14 replies, 31 likes, 3 shares, 1 edition collected and 4 recasts.  Thank you , , ,  and  
+    https://farcaster.xyz/chriscocreated/0x12218fe3
