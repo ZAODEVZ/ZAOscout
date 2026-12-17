@@ -2611,3 +2611,14 @@
     https://farcaster.xyz/chriscocreated/0xe4e05536
 [5] (@chriscocreated) Top supporters of The Arts Centre 🟪   leads with 14 replies, 31 likes, 3 shares, 1 edition collected and 4 recasts.  Thank you , , ,  and  
     https://farcaster.xyz/chriscocreated/0x12218fe3
+
+---
+**ZAOscout digest - 4 items**
+[1] (@chriscocreated) Daily Creative Act 08: Lost Property  First, look around: find something someone else left behind (a glove, a receipt, a ring from a mug) an
+    https://farcaster.xyz/chriscocreated/0xd730a903
+[2] (@chriscocreated) Anyone?? Is it just me? Am I the guardian of a dying tradition?
+    https://farcaster.xyz/chriscocreated/0xda2798c7
+[3] (@chriscocreated) Definitely the most meta creative act to date!
+    https://farcaster.xyz/chriscocreated/0xa06146d1
+[4] (@chriscocreated) “In love with the high tech city feel of Astana” by , in Astana Glimpses at The Arts Centre. Thanks for adding them in.
+    https://farcaster.xyz/chriscocreated/0xe5b24e2e
