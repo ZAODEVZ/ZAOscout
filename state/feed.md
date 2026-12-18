@@ -2622,3 +2622,30 @@
     https://farcaster.xyz/chriscocreated/0xa06146d1
 [4] (@chriscocreated) “In love with the high tech city feel of Astana” by , in Astana Glimpses at The Arts Centre. Thanks for adding them in.
     https://farcaster.xyz/chriscocreated/0xe5b24e2e
+
+---
+**ZAOscout digest - 12 items**
+[1] (r/ClaudeAI) Claude generated tens of thousands of potential biological discoveries in just two months. Anthropic is now committing up to $100 million to test them.
+    https://www.reddit.com/r/ClaudeAI/comments/1yn98d5/claude_generated_tens_of_thousands_of_potential/
+[2] (@chriscocreated) Penut island, in the middle of soy lake
+    https://farcaster.xyz/chriscocreated/0x17c2e3ef
+[3] (r/vibecoding) Thought we were cooked
+    https://www.reddit.com/r/vibecoding/comments/1ynobyl/thought_we_were_cooked/
+[4] (@chriscocreated) Oh sorry! I ment as a thought excercise- as in my personal preference if it were in my house
+    https://farcaster.xyz/chriscocreated/0x9269e762
+[5] (r/ClaudeAI) Seriously Claude??
+    https://www.reddit.com/r/ClaudeAI/comments/1ynnxel/seriously_claude/
+[6] (@chriscocreated) for my wall? right
+    https://farcaster.xyz/chriscocreated/0x7148b921
+[7] (r/ClaudeAI) Opus 5.5 Is banned from reading Anthropic's own publications
+    https://www.reddit.com/r/ClaudeAI/comments/1ynagta/opus_55_is_banned_from_reading_anthropics_own/
+[8] (@chriscocreated) the most important 20%
+    https://farcaster.xyz/chriscocreated/0x1304e141
+[9] (r/ClaudeAI) I'm a creative director, not a developer, and I built a 3D pop-up book app for my nieces with Claude. It's now live on the App Store!
+    https://www.reddit.com/r/ClaudeAI/comments/1yndccq/im_a_creative_director_not_a_developer_and_i/
+[10] (@chriscocreated) do you need to take shelter or do you have the apparel for these conditions?
+    https://farcaster.xyz/chriscocreated/0x7e98076c
+[11] (r/ClaudeAI) Vibe hardware is real: I ported all of KiCad to Rust. 21x faster DRC, built-in autorouter, and Claude edits live (56% more token efficient).
+    https://www.reddit.com/r/ClaudeAI/comments/1ynv0x1/vibe_hardware_is_real_i_ported_all_of_kicad_to/
+[12] (r/vibecoding) I don't believe AI can replace software developers, but why does reddit think AI only writes terrible code and people write great code?
+    https://www.reddit.com/r/vibecoding/comments/1ynd4hc/i_dont_believe_ai_can_replace_software_developers/
