@@ -2470,3 +2470,29 @@
     https://www.reddit.com/r/ClaudeAI/comments/1ynv0x1/vibe_hardware_is_real_i_ported_all_of_kicad_to/
 [12] (r/vibecoding) I don't believe AI can replace software developers, but why does reddit think AI only writes terrible code and people write great code?
     https://www.reddit.com/r/vibecoding/comments/1ynd4hc/i_dont_believe_ai_can_replace_software_developers/
+
+## 2026-12-19T17:30:57.345Z
+[1] (r/LocalLLaMA) We built it
+    https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/we_built_it/
+[2] (@chriscocreated) yes! should be candles for this - is  still here??
+    https://farcaster.xyz/chriscocreated/0xe2f10ce9
+[3] (r/ClaudeAI) Starting with the next Opus model, Claude models will block research on LLMs
+    https://www.reddit.com/r/ClaudeAI/comments/1yoegr1/starting_with_the_next_opus_model_claude_models/
+[4] (@chriscocreated) curiosity, fair! In that case: if I'm not in then I'm out - honest feedback deepens the friendship
+    https://farcaster.xyz/chriscocreated/0x792a079c
+[5] (r/ClaudeAI) Why does Anthropic talk about China like it's Mordor?
+    https://www.reddit.com/r/ClaudeAI/comments/1yoh5no/why_does_anthropic_talk_about_china_like_its/
+[6] (@chriscocreated) haha! that's going to hurt when you inevitably stack it
+    https://farcaster.xyz/chriscocreated/0x857309e4
+[7] (r/LocalLLaMA) 8x Pro 6000 or how i learned to vaporize my savings
+    https://www.reddit.com/r/LocalLLaMA/comments/1yob3ww/8x_pro_6000_or_how_i_learned_to_vaporize_my/
+[8] (@chriscocreated) I know you don’t need us to answer this for you. Which makes me use up too much mental energy wondering why you’ve asked. If you can close t
+    https://farcaster.xyz/chriscocreated/0x4be94fcf
+[9] (r/LocalLLaMA) Glimmer 1.5 30B. New local king?
+    https://www.reddit.com/r/LocalLLaMA/comments/1yo9b6v/glimmer_15_30b_new_local_king/
+[10] (@chriscocreated) "The daily struggle to create something has brought me so much joy"
+    https://farcaster.xyz/chriscocreated/0x064593c7
+[11] (r/LocalLLaMA) Anthropic Blocking Future Model Training.
+    https://www.reddit.com/r/LocalLLaMA/comments/1yoher7/anthropic_blocking_future_model_training/
+[12] (r/ClaudeAI) What's the most boring thing you've automated with Claude that you can't live without anymore?
+    https://www.reddit.com/r/ClaudeAI/comments/1yo6gr4/whats_the_most_boring_thing_youve_automated_with/
