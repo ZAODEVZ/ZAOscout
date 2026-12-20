@@ -2676,3 +2676,30 @@
     https://www.reddit.com/r/LocalLLaMA/comments/1yoher7/anthropic_blocking_future_model_training/
 [12] (r/ClaudeAI) What's the most boring thing you've automated with Claude that you can't live without anymore?
     https://www.reddit.com/r/ClaudeAI/comments/1yo6gr4/whats_the_most_boring_thing_youve_automated_with/
+
+---
+**ZAOscout digest - 12 items**
+[1] (r/LocalLLaMA) Claude sabotaged latest Strata 0.2.35 release
+    https://www.reddit.com/r/LocalLLaMA/comments/1yp6p2z/claude_sabotaged_latest_strata_0235_release/
+[2] (@chriscocreated) love to see it!  What’s the level like there?  Maybe we should get the /padel channel going again.   I’m heading to the courts with my daugh
+    https://farcaster.xyz/chriscocreated/0x6e664154
+[3] (r/LocalLLaMA) Claude also sabotaged my inference engine, Tintero
+    https://www.reddit.com/r/LocalLLaMA/comments/1ypebvq/claude_also_sabotaged_my_inference_engine_tintero/
+[4] (@chriscocreated) haha
+    https://farcaster.xyz/chriscocreated/0x7ac19e76
+[5] (r/LocalLLaMA) I still think about Gemma 4 124b
+    https://www.reddit.com/r/LocalLLaMA/comments/1ypgqk3/i_still_think_about_gemma_4_124b/
+[6] (@chriscocreated) haha! that's why we do these - for fun, and to explore / train different modes of thinking
+    https://farcaster.xyz/chriscocreated/0xbb178046
+[7] (r/LocalLLaMA) I built a full-duplex voice model (speech to speech) that runs locally on 5.2 GB of VRAM. Code and weights released!
+    https://www.reddit.com/r/LocalLLaMA/comments/1ypagv6/i_built_a_fullduplex_voice_model_speech_to_speech/
+[8] (@chriscocreated) for once! :)
+    https://farcaster.xyz/chriscocreated/0x83dd56b1
+[9] (r/LocalLLaMA) DS v4.1 1214 - "Better than frontier"
+    https://www.reddit.com/r/LocalLLaMA/comments/1ypdrxa/ds_v41_1214_better_than_frontier/
+[10] (@chriscocreated) love reading this. Would be amazing to see this as a model for other professions. Sometimed feels that the world of professional service is 
+    https://farcaster.xyz/chriscocreated/0x12a9f4ec
+[11] (r/LocalLLaMA) Claude also sabotaged the way Opencode uses my API keys
+    https://www.reddit.com/r/LocalLLaMA/comments/1ypgb76/claude_also_sabotaged_the_way_opencode_uses_my/
+[12] (@jacek) Over the last three years I've traded a few million in options for the Degen treasury and managed my own exposure to the market. I'm not a t
+    https://farcaster.xyz/jacek/0x35b2ad42
