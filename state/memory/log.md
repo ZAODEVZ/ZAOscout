@@ -2522,3 +2522,29 @@
     https://www.reddit.com/r/LocalLLaMA/comments/1ypgb76/claude_also_sabotaged_the_way_opencode_uses_my/
 [12] (@jacek) Over the last three years I've traded a few million in options for the Degen treasury and managed my own exposure to the market. I'm not a t
     https://farcaster.xyz/jacek/0x35b2ad42
+
+## 2026-12-21T21:37:35.692Z
+[1] (r/LocalLLaMA) Open Source is Actively Under Attack - Do Not Fall for It
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqcz5a/open_source_is_actively_under_attack_do_not_fall/
+[2] (@chriscocreated) Nice! Looks like a quality evening. Looking forward to hopefully getting out there. Family and life etc need to be worked out, but hopefully
+    https://farcaster.xyz/chriscocreated/0x96cbb9b9
+[3] (r/LocalLLaMA) Muse Glimmer 1.5 30B Unbound & Qwen4-35B-A3B Unbound v2.0 are live (GGUF, Basalt, MLX, BF16): Muse sweeps every other uncensored build (0.1% refusal, 4.2x fewer loops, #1 GPQA & tools) + a much cleaner, more powerful Qwen4 v2.0
+    https://www.reddit.com/r/LocalLLaMA/comments/1yq6ny0/muse_glimmer_15_30b_unbound_qwen435ba3b_unbound/
+[4] (@chriscocreated) “The only thing odd about me is that I chose it”
+    https://farcaster.xyz/chriscocreated/0x3ea8b3ad
+[5] (r/LocalLLaMA) Mistral 5 flash dangerously close to Fable 5 on Agent Arena. Beats kimi k3.1 and DSv4.1F 1214
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqd2p9/mistral_5_flash_dangerously_close_to_fable_5_on/
+[6] (@chriscocreated) Glad to hear it!  When are you releasing your Christmas countdown candles?? 😁
+    https://farcaster.xyz/chriscocreated/0xe2395042
+[7] (r/LocalLLaMA) Guide: Running Muse Glimmer 1.5 30B (Offical INT4) at 154 tok/s on an RTX 3060 12GB with 1M context support!
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqca8r/guide_running_muse_glimmer_15_30b_offical_int4_at/
+[8] (@chriscocreated) Thanks Electra, I’m looking forward to watching the developments
+    https://farcaster.xyz/chriscocreated/0x3a9e0467
+[9] (r/LocalLLaMA) So everything blew up over past 3 months?
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqaxm8/so_everything_blew_up_over_past_3_months/
+[10] (@jacek) Degen is my founder token. I plan to keep working on it many years down the line, whether the price trends up or down.  My success with Dege
+    https://farcaster.xyz/jacek/0x091fd479
+[11] (r/LocalLLaMA) NemoChonk nano is VERY impressive
+    https://www.reddit.com/r/LocalLLaMA/comments/1yq9zoi/nemochonk_nano_is_very_impressive/
+[12] (r/LocalLLaMA) nvidia/Nemotron-Labs-Cascade-3-30B-A3B · Hugging Face
+    https://www.reddit.com/r/LocalLLaMA/comments/1yq4985/nvidianemotronlabscascade330ba3b_hugging_face/
