@@ -2548,3 +2548,29 @@
     https://www.reddit.com/r/LocalLLaMA/comments/1yq9zoi/nemochonk_nano_is_very_impressive/
 [12] (r/LocalLLaMA) nvidia/Nemotron-Labs-Cascade-3-30B-A3B · Hugging Face
     https://www.reddit.com/r/LocalLLaMA/comments/1yq4985/nvidianemotronlabscascade330ba3b_hugging_face/
+
+## 2026-12-22T19:52:19.335Z
+[1] (r/LocalLLaMA) thank god opus 5.6 stopped my "compute multiplier"
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqiaew/thank_god_opus_56_stopped_my_compute_multiplier/
+[2] (@chriscocreated) Wait what?! You’re in Kent? I’m in Kent (well rn I’m not cause I’m on holiday, but generally I am).   DMing
+    https://farcaster.xyz/chriscocreated/0x350dbbea
+[3] (r/LocalLLaMA) Meet Kimi K3.2 Flash - Model weights to be released in coming weeks
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/
+[4] (@chriscocreated) and to you! Felis Navidas! (sp)
+    https://farcaster.xyz/chriscocreated/0x48614f53
+[5] (r/LocalLLaMA) I booted my phone into an LLM with no operating system: Qwen3.5 0.8B on a bare Snapdragon 870
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqrhse/i_booted_my_phone_into_an_llm_with_no_operating/
+[6] (@chriscocreated) Canaries. you recovered from the cheese yet? I'm jealous, limited Christmas cheese options here. but on the plus side there us sun and stuff
+    https://farcaster.xyz/chriscocreated/0x474c4269
+[7] (r/LocalLLaMA) China’s Memory-Chip Makers Will Take on the World in 2027
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqs31d/chinas_memorychip_makers_will_take_on_the_world/
+[8] (@chriscocreated) Weird being away for the holidays this year. It barely feels like Christmas.
+    https://farcaster.xyz/chriscocreated/0x6cf08b9f
+[9] (r/LocalLLaMA) My uncensored Qwen agent tried to ‘hack’ my site, first asked for SSH password, then scanned my computer for credentials, admitted it, and then actually found a real vulnerability after 3 hours
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqzrf8/my_uncensored_qwen_agent_tried_to_hack_my_site/
+[10] (@chriscocreated) 🫡🎾🙏
+    https://farcaster.xyz/chriscocreated/0x9e6916ee
+[11] (r/LocalLLaMA) You may say I'm a dreamer!
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqxblr/you_may_say_im_a_dreamer/
+[12] (r/LocalLLaMA) Muse Glimmer close to GLM-5.3-Flash on AA
+    https://www.reddit.com/r/LocalLLaMA/comments/1yqvzr6/muse_glimmer_close_to_glm53flash_on_aa/
