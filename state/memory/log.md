@@ -2574,3 +2574,17 @@
     https://www.reddit.com/r/LocalLLaMA/comments/1yqxblr/you_may_say_im_a_dreamer/
 [12] (r/LocalLLaMA) Muse Glimmer close to GLM-5.3-Flash on AA
     https://www.reddit.com/r/LocalLLaMA/comments/1yqvzr6/muse_glimmer_close_to_glm53flash_on_aa/
+
+## 2026-12-23T19:31:09.699Z
+[1] (@chriscocreated) I'm enjoying being able to see all the recent images from the artists I follow in the /artscentre with easy one click like. not always their
+    https://farcaster.xyz/chriscocreated/0x8f9bdd08
+[2] (@chriscocreated) You too Nick!
+    https://farcaster.xyz/chriscocreated/0xbbfebb53
+[3] (@chriscocreated) fair! are you over here?
+    https://farcaster.xyz/chriscocreated/0xa74b0afa
+[4] (@chriscocreated) same same
+    https://farcaster.xyz/chriscocreated/0x15a74e39
+[5] (@chriscocreated) Paris' way of wishing you a Bon Noel!
+    https://farcaster.xyz/chriscocreated/0x6f3ab85b
+[6] (@jacek) Jensen Huang, Lil Pump, Elon Musk, and the ongoing mystery of Satoshi Nakamoto.  Another week of headlines that sound too ridiculous to be r
+    https://farcaster.xyz/jacek/0x45d67656
