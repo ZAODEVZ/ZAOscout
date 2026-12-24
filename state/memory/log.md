@@ -2588,3 +2588,23 @@
     https://farcaster.xyz/chriscocreated/0x6f3ab85b
 [6] (@jacek) Jensen Huang, Lil Pump, Elon Musk, and the ongoing mystery of Satoshi Nakamoto.  Another week of headlines that sound too ridiculous to be r
     https://farcaster.xyz/jacek/0x45d67656
+
+## 2026-12-24T19:28:22.120Z
+[1] (@chriscocreated) Now a dedicated feed for all the images from artists you are following https://artscentre.xyz/following
+    https://farcaster.xyz/chriscocreated/0x26447ee3
+[2] (@chriscocreated) Weekly (Daily) Creative Act 15: Still Life with Leftovers  The holidays leave things behind: a half-eaten plate, a pile of wrapping, one glo
+    https://farcaster.xyz/chriscocreated/0x24adb335
+[3] (@chriscocreated) One of my favourite things to come out of the arts centre so far.  Poems from  inspired by artwork form   and    https://artscentre.xyz/coll
+    https://farcaster.xyz/chriscocreated/0x54740864
+[4] (@chriscocreated) I’ve been in Spain 5 days and I can’t stop saying Bom Dia
+    https://farcaster.xyz/chriscocreated/0x93b3dd9a
+[5] (@jacek) The view from the top looks pretty Based. 🎩
+    https://farcaster.xyz/jacek/0xbebe3f5c
+[6] (@jacek) yes, outlined the full plan and next steps in these two articles 🎩  https://x.com/jacek0x/status/2123007294342357056  https://x.com/jacek0x
+    https://farcaster.xyz/jacek/0x1fc53cf0
+[7] (@jacek) Happy Xmas everyone! 🎄  Our first one with our daughter, so this year is extra special.  In Poland we celebrate on Xmas Eve, with pierogi w
+    https://farcaster.xyz/jacek/0x4d5a1acc
+[8] (@jacek) I'm not building a protocol, so there's nothing to build around at the moment, but these two articles cover what I'm working on and where De
+    https://farcaster.xyz/jacek/0xbc91d61e
+[9] (@jacek) OKX announcement: https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs  I will never DM you about migrating or
+    https://farcaster.xyz/jacek/0x7fca0925
