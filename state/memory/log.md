@@ -2608,3 +2608,11 @@
     https://farcaster.xyz/jacek/0xbc91d61e
 [9] (@jacek) OKX announcement: https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs  I will never DM you about migrating or
     https://farcaster.xyz/jacek/0x7fca0925
+
+## 2026-12-25T19:15:27.507Z
+[1] (@chriscocreated) Merry Christmas!
+    https://farcaster.xyz/chriscocreated/0x81e7ca4a
+[2] (@jacek) That's the plan 🤝
+    https://farcaster.xyz/jacek/0xba767d4f
+[3] (@jacek) Happy Holidays Degens 🎩🎄
+    https://farcaster.xyz/jacek/0xaa84d92a
